@@ -1,0 +1,9 @@
+# Gradle and Android build output
+.gradle/
+build/
+app/build/
+
+# Android Studio and machine-specific settings
+.idea/
+*.iml
+local.properties
